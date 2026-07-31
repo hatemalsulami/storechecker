@@ -1,0 +1,34 @@
+:root {
+  /* color */
+  --c-primary: #004956;
+  --c-primary-dark: #003a44;
+  --c-primary-lightest: #F1F8F9;
+  --c-secondary: #A4FFE5;
+  --c-secondary-bright: #2CF2C7;
+  --c-secondary-lightest: #F1FFFB;
+  --c-success: #2BBF86;
+  --c-info: #74ABF5;
+  --c-warning: #FFBF69;
+  --c-danger: #F77479;
+  --c-surface: #FFFFFF;
+  --c-surface-alt: #F7F7F7;
+  --c-fg: #1A1A1A;
+  --c-fg-muted: #555555;
+  --c-fg-soft: #888888;
+  --c-line: #ECECEC;
+  /* type */
+  --font-sans: "PingAR LT", "PingARLT", "Ping AR + LT", "IBM Plex Sans Arabic",
+    "Tajawal", system-ui, sans-serif;
+  /* radius */
+  --r-input: 8px; --r-btn: 12px; --r-card: 20px; --r-pill: 999px;
+  /* shadow */
+  --shadow-sm: 0 1px 2px rgba(0,73,86,.06);
+  --shadow-md: 0 8px 24px rgba(0,73,86,.08);
+  --shadow-lg: 0 24px 48px rgba(0,73,86,.10);
+  /* space (4px base) */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
+  /* motion */
+  --duration-fast: 150ms; --duration-base: 250ms;
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}
